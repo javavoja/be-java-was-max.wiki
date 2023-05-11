@@ -11,6 +11,14 @@ Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)by
 
 Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이터를 처리한다 <<<<<<<
 
+InputStream: 봤지만 이해가 잘 되지 않음 -> (일단 pass)
+
+InputStreamReader: InputStream과 다르게 char를 리턴 -> '문자열로 변환 가능'   (아스키 코드와 byte의 관계 ->> ??  )
+   
+   InputStream inputStream = System.in;
+   InputStreamReader reader = new InputStreamReader(inputStream);
+
+
 
 
 
