@@ -12,34 +12,34 @@
 - (웹 서버: HTTP 기반으로 작동) was도 http 기반으로 작동(웹 서버가 하는 것은 was도 가능)
 
 <따라하면서 익히는>
-(1) Logger 사용법: 클래스 이름이 was라면
-(임포트 org.slf4j.Logger + org.slf4j.LoggerFactory;) 
-private static final Logger logger = LoggerFactory.getLogger(was.class);   ->  클래스 필드 
-logger.info("Web Application Server started {} port.", port) -> System.out.print와 비슷한데 조금 다르다!
+(1) Logger 사용법: 클래스 이름이 was라면<br>
+(임포트 org.slf4j.Logger + org.slf4j.LoggerFactory;) <br>
+private static final Logger logger = LoggerFactory.getLogger(was.class);   ->  클래스 필드 <br>
+logger.info("Web Application Server started {} port.", port) -> System.out.print와 비슷한데 조금 다르다!<br>
 
 
 (2) InputStream / InputStreamReader / BufferedReader (콘솔 입출력)
 
-Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)byte의 연속된 집합이다
+Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)byte의 연속된 집합이다<br>
 
-Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이터를 처리한다 <<<<<<<
+Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이터를 처리한다 <<<<<<<<br>
 
 **InputStream**: 봤지만 이해가 잘 되지 않음 -> (일단 pass)
 
 **InputStreamReader**: InputStream과 다르게 char를 리턴 -> '문자열로 변환 가능'   (아스키 코드와 byte의 관계 ->> ??  )
    
-   InputStream inputStream = System.in;
-   InputStreamReader reader = new InputStreamReader(inputStream);
-   char[] chars = new char[3];
-   reader.read(chars);
+   InputStream inputStream = System.in;<br>
+   InputStreamReader reader = new InputStreamReader(inputStream);<br>
+   char[] chars = new char[3];<br>
+   reader.read(chars);<br>
 ---> InputStreamReader는 InputStream을 받고 (InputStreamReader.read()로 char배열을...) -> (이거는 char배열의 길이 정보 지정이고, 미션에선 BufferedReader 사용 ->)
 
 **BufferedReader**: \n과 같이 새로운 줄이 생기기 전(엔터 입력 전)까지(+ 내용이 stream에 꽉차서 null을 반환하기 전까지) 모든 값을 저장. 
 
-InputStream inputStream = System.in(InputStream을 불러오는데) 
-InputStreamReader reader = new InputStreamReader(inputStream);
-BufferedReader br = new BufferedReader(reader); 
-String s = br.readLine();
+InputStream inputStream = System.in(InputStream을 불러오는데)<br>
+InputStreamReader reader = new InputStreamReader(inputStream);<br>
+BufferedReader br = new BufferedReader(reader); <br>
+String s = br.readLine();<br>
 (Scanner보다 효율적인 메모리 사용!)
 
 
