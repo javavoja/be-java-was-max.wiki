@@ -35,12 +35,12 @@ Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이
 ---> InputStreamReader는 InputStream을 받고 (InputStreamReader.read()로 char배열을...) -> (이거는 char배열의 길이 정보 지정이고, 미션에선 BufferedReader 사용 ->)
 
 **BufferedReader**: \n과 같이 새로운 줄이 생기기 전(엔터 입력 전)까지(+ 내용이 stream에 꽉차서 null을 반환하기 전까지) 모든 값을 저장. 
+(Scanner보다 효율적인 메모리 사용!)
 
 InputStream inputStream = System.in(InputStream을 불러오는데)<br>
 InputStreamReader reader = new InputStreamReader(inputStream);<br>
 BufferedReader br = new BufferedReader(reader); <br>
 String s = br.readLine();<br>
-(Scanner보다 효율적인 메모리 사용!)
 
 
 
