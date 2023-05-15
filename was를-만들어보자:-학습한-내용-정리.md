@@ -18,7 +18,7 @@ private static final Logger logger = LoggerFactory.getLogger(was.class);   ->  �
 logger.info("Web Application Server started {} port.", port) -> System.out.print와 비슷한데 조금 다르다!
 
 
-(2) InputStream / InputStreamReader / BufferedReader
+(2) InputStream / InputStreamReader / BufferedReader (콘솔 입출력)
 
 Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)byte의 연속된 집합이다
 
@@ -32,9 +32,16 @@ Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이
    InputStreamReader reader = new InputStreamReader(inputStream);
    char[] chars = new char[3];
    reader.read(chars);
----> InputStreamReader는 InputStream을 받고 (InputStreamReader.read()로 char배열을...) -> (이거는 char배열의 길이 정보 지정이고, 미션에선 BufferedReader 사용 
+---> InputStreamReader는 InputStream을 받고 (InputStreamReader.read()로 char배열을...) -> (이거는 char배열의 길이 정보 지정이고, 미션에선 BufferedReader 사용 ->)
 
-**BufferedReader**: 
+**BufferedReader**: \n과 같이 새로운 줄이 생기기 전(엔터 입력 전)까지(+ 내용이 stream에 꽉차서 null을 반환하기 전까지) 모든 값을 저장. 
+
+InputStream inputStream = System.in(InputStream을 불러오는데) 
+InputStreamReader reader = new InputStreamReader(inputStream);
+BufferedReader br = new BufferedReader(reader); 
+String s = br.readLine();
+(Scanner보다 효율적인 메모리 사용!)
+
 
 
 클라이언트(브라우저)  ->  HTTP request<br>
