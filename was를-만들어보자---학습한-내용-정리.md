@@ -1,4 +1,15 @@
-따라하면서 익히는
+<was 개념>
+was: (웹서버와 was의 구분: 다른 개념) was(web application server) 
+- 웹서버는 static contents, was는 dinamic contents. 웹서버에는 아파치, nginx, was , was는 톰캣 등이 있다. 
+- was는 DB 조회 등 로직 처리를 담당하고, 미들웨어이고, '웹 컨테이너'나 '서블릿 컨테이너'이다. ('컨테이너'는 JSP나 서블릿 구동 환경이다)
+was 는 웹서버의 역할과 웹컨테이너의 역할을 둘 다 할 수도 있는데 분리하는 것이 바람직하다
+
+
+
+
+
+
+<따라하면서 익히는>
 (1) Logger 사용법: 클래스 이름이 was라면
 (임포트 org.slf4j.Logger + org.slf4j.LoggerFactory;) 
 private static final Logger logger = LoggerFactory.getLogger(was.class);   ->  클래스 필드 
