@@ -24,7 +24,10 @@ Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)by
 
 Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이터를 처리한다 <<<<<<<<br>
 
-**InputStream**: 봤지만 이해가 잘 되지 않음 -> (일단 pass)
+**InputStream**: 봤지만 이해가 잘 되지 않음 -> (일단 pass) <br>
+InputStream(OutputStream은 출력)자바에서 가장 기본이 되는 입력 스트림 + 바이트 스트림이라서 바이트 단위로 데이터 입력을 받는다<br> 그런데 문자로 바로 확인하기에는(뭔가)문제가 있어서, char 형태로 처리하기 위해 -> InputStreamReader(문자스트림)이 역할을 한다.<br>
+그런데 이것은 '문자'이고 '문자열'로 처리하는 것은 불편하기 때문에 Buffer를 통해 입력받은 문자를 쌓아둔 뒤 한 번에 내보내서 문자열로 처리한다(???) -> BufferedReader 입력 메소드인 readLine()이 공백 포함 한 줄 전체를 읽어서 String으로 리턴한다. (char 타입의 직렬화 == 문자열)
+
 
 **InputStreamReader**: InputStream과 다르게 char를 리턴 -> '문자열로 변환 가능'   (아스키 코드와 byte의 관계 ->> ??  )
    
@@ -51,5 +54,10 @@ String s = br.readLine();<br>
 서버  ->  Http response<br>
  ->  요청받은 것을 줘야 하는 상황! (1단계)  
 <br><br>
-Inputstream    ->   BufferedReader   ->  Outputstream
+Inputstream    ->   BufferedReader   ->  Outputstream<br><br>
+
+
+<소켓 네트워크 원리> 
+- 서버는 이렇게 작동한다: <br>
+
 
