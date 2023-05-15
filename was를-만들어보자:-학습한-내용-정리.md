@@ -1,5 +1,5 @@
 <was 개념> <br>
-- 웹서버와 was의 구분: 다른 개념이다. was(web application server) 
+- 웹서버와 was의 구분: 다른 개념이다. was(web application server) -> 웹 컨테이너로 구분
 - 웹서버는 static contents, was는 dinamic contents. 웹서버에는 아파치, nginx, was , was는 톰캣 등이 있다. 
 - was는 DB 조회 등 로직 처리를 담당. 미들웨어. '웹 컨테이너' 또는 '서블릿 컨테이너'. ('컨테이너'는 JSP/서블릿 구동 환경)
 - was 는 웹서버 / 웹컨테이너 역할을 둘 다 할 수도 있는데 분리하는 것이 바람직.
@@ -24,16 +24,17 @@ Stream 객체: (컴퓨터는 2진 bit로 데이터를 byte로 주고받고...)by
 
 Http 송수신 데이터는 스트림으로 간주되서 스트림 API로 데이터를 처리한다 <<<<<<<
 
-InputStream: 봤지만 이해가 잘 되지 않음 -> (일단 pass)
+**InputStream**: 봤지만 이해가 잘 되지 않음 -> (일단 pass)
 
-InputStreamReader: InputStream과 다르게 char를 리턴 -> '문자열로 변환 가능'   (아스키 코드와 byte의 관계 ->> ??  )
+**InputStreamReader**: InputStream과 다르게 char를 리턴 -> '문자열로 변환 가능'   (아스키 코드와 byte의 관계 ->> ??  )
    
    InputStream inputStream = System.in;
    InputStreamReader reader = new InputStreamReader(inputStream);
+   char[] chars = new char[3];
+   reader.read(chars);
+---> InputStreamReader는 InputStream을 받고 (InputStreamReader.read()로 char배열을...) -> (이거는 char배열의 길이 정보 지정이고, 미션에선 BufferedReader 사용 
 
-
-
-
+**BufferedReader**: 
 
 
 클라이언트(브라우저)  ->  HTTP request<br>
