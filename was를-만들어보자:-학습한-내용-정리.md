@@ -11,7 +11,7 @@
 - was만 쓰면 -> 안된다 -> was는 DB 검색 등 로직 처리에 집중해야 하고 -> 정적 컨텐츠는 웹 서버에게 맡겨야 서버 부하가 방지된다(뭔가 궁금한데...)
 - (웹 서버: HTTP 기반으로 작동) was도 http 기반으로 작동(웹 서버가 하는 것은 was도 가능)
 
-<따라하면서 익히는>
+<따라하면서 익히는><br>
 (1) Logger 사용법: 클래스 이름이 was라면<br>
 (임포트 org.slf4j.Logger + org.slf4j.LoggerFactory;) <br>
 private static final Logger logger = LoggerFactory.getLogger(was.class);   ->  클래스 필드 <br>
