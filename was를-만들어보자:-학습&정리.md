@@ -75,7 +75,11 @@ Inputstream    ->   BufferedReader   ->  Outputstream<br><br>
 
 클라이언트              
 서버 
-                          
+
+
+/// 학습 필요 사항 ///
+- 파일 주소를 ./로 시작 (-> 알고 보니 원래 써야 하는 것은 src/... )
+- DataOutputStream 무엇일까                        
 
 
 
