@@ -82,4 +82,7 @@ Inputstream    ->   BufferedReader   ->  Outputstream<br><br>
 - DataOutputStream 무엇일까                        
 
 
-
+<5월 31일>
+MIME / Content-type에 대해
+- GET에서는 (value=text 형태로 보내지기 때문에....?) Content-type이 필요없다
+- 하지만 POST, PUT은 Body에 data를 보내기 때문에 Content-Type이 필요하다
